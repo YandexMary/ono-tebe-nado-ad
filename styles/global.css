@@ -1,16 +1,10 @@
-/* styles/global.css — глобальные сбросы и общие стили
-   Сбрасывает часть браузерных настроек и задаёт общие стили для всех элементов.
-   Эти настройки предотвращают странное поведение элементов в процессе вёрстки.
-   Макет рассчитан на экраны ноутбуков; стили для меньших экранов изучаются позже. */
-
-/* Корректная модель размеров для всех элементов */
+/* styles/global.css — глобальные сбросы и общие стили */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-/* Сброс внешних отступов у body и типовых элементов */
 html,
 body,
 h1,
@@ -28,7 +22,6 @@ dd {
   padding: 0;
 }
 
-/* Сброс списков: убираем маркеры и отступы по умолчанию */
 ul,
 ol {
   list-style: none;
@@ -36,35 +29,31 @@ ol {
   padding: 0;
 }
 
-/* Ширина body фиксирована под макет для ноутбуков, отцентрирована на широких экранах */
 body {
-  width: 1360px;
-  min-height: 100vh;
+  width: 100%;
+  max-width: 1100px;
   margin: 0 auto;
-  font-family: "Raleway", Arial, sans-serif;
+  font-family: "Raleway";
   font-size: 16px;
   line-height: 1.4;
-  color: #ffffff;
-  background-color: #000000;
+  color: #000000;
+  background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Изображения: на всю ширину родителя, сохраняя пропорции */
 img {
   max-width: 100%;
   height: auto;
   display: block;
 }
 
-/* Ссылки наследуют цвет и не подчёркиваются по умолчанию */
 a {
   color: inherit;
   text-decoration: none;
 }
 
-/* Кнопки наследуют шрифт и реагируют на курсор */
 button {
-  font-family: inherit;
+  font-family: "Raleway";
   cursor: pointer;
 }
