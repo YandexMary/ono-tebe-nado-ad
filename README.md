@@ -6,11 +6,7 @@
 
 ## Ссылка на репозиторий
 
-> **Важно:** автотест проверяет наличие в этом файле ссылки на ваш репозиторий.
-> Замените плейсхолдер ниже на адрес вашего репозитория на GitHub (например,
-> `https://github.com/ваш-логин/ono-tebe-nado-ad`) и закоммитьте изменение.
-
-https://github.com/ваш-логин/ono-tebe-nado-ad
+https://github.com/YandexMary/ono-tebe-nado-ad
 
 ## Технологии
 
@@ -47,7 +43,7 @@ ono-tebe-nado-ad/
 1. Клонируйте репозиторий:
 
    ```bash
-   git clone https://github.com/ваш-логин/ono-tebe-nado-ad.git
+   git clone https://github.com/YandexMary/ono-tebe-nado-ad
    cd ono-tebe-nado-ad
    ```
 
